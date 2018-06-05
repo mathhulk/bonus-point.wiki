@@ -1,0 +1,1 @@
+The image above exemplifies the user interface.
